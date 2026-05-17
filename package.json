@@ -1,0 +1,1 @@
+{"type":"module","jest":{"transform":{"^.+\\.jsx?$":"babel-jest"}},"devDependencies":{"@babel/core":"^7.29.0","@babel/preset-env":"^7.29.5","babel-jest":"^30.4.1","jest":"^30.4.2"},"scripts":{"test":"jest"}}

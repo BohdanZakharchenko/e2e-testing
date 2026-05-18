@@ -1,19 +1,36 @@
 {
-    "type":"module",
-    "jest":{
-        "transform":{
-            "^.+\\.jsx?$":"babel-jest"
-            }
-            },"devDependencies":{
-                "@babel/core":"^7.29.0",
-                "@babel/preset-env":"^7.29.5",
-                "babel-jest":"^30.4.1",
-                "jest":"^30.4.2"
-            },
-                "scripts":{
-                    "test":"jest"
-                },
-                "dependencies":{
-                    "axios":"^1.16.1"
-                    }
- }
+    "type": "module",
+    "jest": {
+        "transform": {
+            "^.+\\.jsx?$": "babel-jest"
+        }
+    },
+    "devDependencies": {
+        "@babel/core": "^7.29.0",
+        "@babel/preset-env": "^7.29.5",
+        "babel-jest": "^30.4.1",
+        "jest": "^30.4.2",
+        "puppeteer-core": "^19.11.1"
+    },
+    "scripts": {
+        "test": "jest"
+    },
+    "dependencies": {
+        "axios": "^1.16.1"
+    },
+    "name": "ui-testing",
+    "version": "1.0.0",
+    "description": "��#\u0000 \u0000u\u0000n\u0000i\u0000t\u0000-\u0000t\u0000e\u0000s\u0000t\u0000i\u0000n\u0000g\u0000\r\u0000 \u0000",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/BohdanZakharchenko/unit-testing.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/BohdanZakharchenko/unit-testing/issues"
+    },
+    "homepage": "https://github.com/BohdanZakharchenko/unit-testing#readme"
+}
